@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "replay_recorder",
+  "version": "${version}",
+  "name": "Replay Recorder",
+  "description": "In-game control panel for the Replay Recorder Android companion.",
+  "authors": ["Replay Recorder"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.replayrecorder.ReplayRecorderClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
